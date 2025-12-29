@@ -12,6 +12,7 @@ html, body {
 body {
     background-color: #000000;
     color: #ffffff;
+    user-select: none;
 }
 
 main {
@@ -50,5 +51,6 @@ main {
         opacity: 0;
         transition: all .3s ease-out;
         mix-blend-mode: difference;
+        pointer-events: none;
     }
 }

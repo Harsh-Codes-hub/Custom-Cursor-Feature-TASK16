@@ -12,6 +12,9 @@ html, body {
 body {
   background-color: #000000;
   color: #ffffff;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 
 main {
@@ -49,4 +52,5 @@ main .cursor {
   opacity: 0;
   transition: all 0.3s ease-out;
   mix-blend-mode: difference;
+  pointer-events: none;
 }/*# sourceMappingURL=style.css.map */
